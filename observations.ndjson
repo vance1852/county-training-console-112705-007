@@ -1,0 +1,16 @@
+{"seq": 1, "at": 0, "device": "coach", "kind": "coach_assign", "run": "train-1", "coach": "a"}
+{"seq": 2, "at": 1, "device": "benchA", "kind": "stage", "run": "train-1", "mode": "detail", "part": "intro", "boot": 2}
+{"seq": 3, "at": 2, "device": "benchA", "kind": "attach", "run": "train-1", "boot": 2, "accessory": "T1"}
+{"seq": 4, "at": 3, "device": "benchA", "kind": "clock", "boot": 2, "offset": 10, "err": 1}
+{"seq": 5, "at": 15, "device": "benchA", "kind": "action", "run": "train-1", "boot": 2, "accessory": "T1", "name": "pedal", "tick": 4, "source": "learner"}
+{"seq": 6, "at": 19, "device": "benchA", "kind": "pause", "run": "train-1", "boot": 2, "at_local": 18}
+{"seq": 7, "at": 22, "device": "benchA", "kind": "action", "run": "train-1", "boot": 2, "accessory": "T1", "name": "lamp", "tick": 8, "source": "learner"}
+{"seq": 8, "at": 23, "device": "benchA", "kind": "action", "run": "train-1", "boot": 2, "accessory": "T1", "name": "lamp", "tick": 12, "source": "manual"}
+{"seq": 9, "at": 25, "device": "benchA", "kind": "resume", "run": "train-1", "boot": 2, "at_local": 24}
+{"seq": 10, "at": 30, "device": "benchA", "kind": "action", "run": "train-1", "boot": 2, "accessory": "T1", "name": "lamp", "tick": 18, "source": "learner"}
+{"seq": 11, "at": 31, "device": "coach", "kind": "sign", "run": "train-1", "part": "intro", "coach": "a", "refs": [5, 10]}
+{"seq": 12, "at": 32, "device": "coach", "kind": "move", "run": "train-1", "to": "benchB", "part": "detail", "coach": "b"}
+{"seq": 13, "at": 33, "device": "benchB", "kind": "stage", "run": "train-1", "part": "intro", "mode": "starter", "boot": 1}
+{"seq": 14, "at": 34, "device": "benchA", "kind": "action", "run": "train-1", "boot": 2, "accessory": "T1", "name": "dial", "tick": 16, "source": "learner"}
+{"seq": 15, "at": 40, "device": "coach", "kind": "coach_assign", "run": "train-2", "coach": "b"}
+{"seq": 16, "at": 43, "device": "benchB", "kind": "stage", "run": "train-2", "part": "intro", "mode": "starter", "boot": 2}

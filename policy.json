@@ -1,0 +1,41 @@
+{
+  "devices": {
+    "benchA": {
+      "modes": [
+        "starter",
+        "detail"
+      ],
+      "capabilities": [
+        "dial",
+        "lamp",
+        "pedal"
+      ]
+    },
+    "benchB": {
+      "modes": [
+        "starter"
+      ],
+      "capabilities": [
+        "lamp",
+        "pedal"
+      ]
+    }
+  },
+  "segments": {
+    "intro": {
+      "steps": [
+        "pedal",
+        "lamp"
+      ],
+      "transfer_after": true
+    },
+    "detail": {
+      "steps": [
+        "dial",
+        "lamp"
+      ],
+      "transfer_after": false
+    }
+  },
+  "clock_error_s": 2
+}
