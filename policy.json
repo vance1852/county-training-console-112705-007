@@ -27,14 +27,16 @@
         "pedal",
         "lamp"
       ],
-      "transfer_after": true
+      "transfer_after": true,
+      "max_gap_s": 20
     },
     "detail": {
       "steps": [
         "dial",
         "lamp"
       ],
-      "transfer_after": false
+      "transfer_after": false,
+      "max_gap_s": 12
     }
   },
   "clock_error_s": 2

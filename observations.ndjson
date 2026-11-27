@@ -14,3 +14,9 @@
 {"seq": 14, "at": 34, "device": "benchA", "kind": "action", "run": "train-1", "boot": 2, "accessory": "T1", "name": "dial", "tick": 16, "source": "learner"}
 {"seq": 15, "at": 40, "device": "coach", "kind": "coach_assign", "run": "train-2", "coach": "b"}
 {"seq": 16, "at": 43, "device": "benchB", "kind": "stage", "run": "train-2", "part": "intro", "mode": "starter", "boot": 2}
+{"seq": 17, "at": 44, "device": "benchB", "kind": "attach", "run": "train-2", "boot": 2, "accessory": "T2"}
+{"seq": 18, "at": 45, "device": "benchB", "kind": "clock", "boot": 2, "offset": 40, "err": 1}
+{"seq": 19, "at": 47, "device": "benchB", "kind": "action", "run": "train-2", "boot": 2, "accessory": "T2", "name": "pedal", "tick": 7, "source": "learner"}
+{"seq": 20, "at": 51, "device": "benchB", "kind": "action", "run": "train-2", "boot": 2, "accessory": "T2", "name": "lamp", "tick": 11, "source": "learner"}
+{"seq": 21, "at": 54, "device": "coach", "kind": "sign", "run": "train-2", "part": "intro", "coach": "b", "refs": [19, 20]}
+{"seq": 22, "at": 55, "device": "benchA", "kind": "clock_review", "boot": 2, "offset": 8, "err": 4, "refs": [4, 11]}
